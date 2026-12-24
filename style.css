@@ -1,0 +1,30 @@
+:root{color-scheme:light dark;--bg:#eceff5;--ink:#171c33;--mute:#535b78;--line:#c3c9d9;--red:#c8202f;--one:#171c33;--zero:#aeb6cb;--free:#dde2ec}
+@media(prefers-color-scheme:dark){:root{--bg:#12162a;--ink:#e8ebf5;--mute:#a0a8c4;--line:#333a57;--red:#ff6b70;--one:#e8ebf5;--zero:#535c80;--free:#1e243d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.6 "Avenir Next",Avenir,"Segoe UI",Ubuntu,Cantarell,"Noto Sans",sans-serif}
+main,footer{max-width:62rem;margin:0 auto;padding:0 max(1.25rem,4vw)}
+a{color:inherit;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:.2em}
+a:hover{color:var(--red)}
+a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+code{font-family:ui-monospace,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:.95em}
+header{padding:clamp(3rem,10vw,7rem) 0 clamp(2.5rem,6vw,4rem)}
+h1{margin:0;font-size:clamp(3.2rem,15vw,9.5rem);line-height:.95;letter-spacing:-.045em;font-weight:700}
+h1 span{color:var(--red)}
+header p{margin:1.5rem 0 0;max-width:34rem;font-size:1.25rem;line-height:1.5}
+section{border-top:1px solid var(--line);padding:2.5rem 0 3rem}
+h2{margin:0 0 1rem;font-size:1.5rem;line-height:1.25;letter-spacing:-.015em}
+p{max-width:38rem;margin:0 0 1rem}
+.prefix{font-size:clamp(1.25rem,5.5vw,2.5rem);line-height:1.3;margin:0 0 1.25rem}
+.bits{display:grid;grid-template-columns:repeat(32,1fr);gap:3px;margin:0 0 1rem}
+.bits i{aspect-ratio:1;background:var(--free)}
+.bits .o{background:var(--one)}.bits .z{background:var(--zero)}
+@media(max-width:40rem){.bits{grid-template-columns:repeat(16,1fr)}}
+.note{color:var(--mute)}
+ul{list-style:none;margin:0;padding:0}
+.up li{display:grid;grid-template-columns:8.5rem 1fr;gap:0 1.5rem;align-items:baseline;padding:.85rem 0;border-top:1px solid var(--line)}
+.up li:first-child{border-top:0}
+.up a{font-weight:700;font-size:1.2rem;font-variant-numeric:tabular-nums}
+@media(max-width:26rem){.up li{grid-template-columns:1fr}}
+.links li{margin:.5rem 0}
+footer{color:var(--mute);padding-bottom:3rem}
+footer p{border-top:1px solid var(--line);padding-top:1.5rem;max-width:none}
